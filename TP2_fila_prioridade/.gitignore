@@ -1,0 +1,15 @@
+fila
+fila.exe
+testes
+testes.exe
+*.o
+*.out
+a.out
+
+# Zip da entrega
+*.zip
+
+# Editores
+.vscode/
+.idea/
+*.swp
